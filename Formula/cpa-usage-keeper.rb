@@ -2,19 +2,19 @@ class CpaUsageKeeper < Formula
   desc "Standalone CPA usage persistence and dashboard service"
   homepage "https://github.com/Willxup/cpa-usage-keeper"
   license "MIT"
-  version "2.2.1"
+  version "2.2.2"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/Willxup/cpa-usage-keeper/releases/download/v2.2.1/cpa-usage-keeper_v2.2.1_darwin_arm64.tar.gz"
-      sha256 "bf5bae45c88f6b02dc7c6dd44e35a3373339b13d3d88b5ece544b82faac4ebf6"
+      url "https://github.com/Willxup/cpa-usage-keeper/releases/download/v2.2.2/cpa-usage-keeper_v2.2.2_darwin_arm64.tar.gz"
+      sha256 "77e05c4fc74ed430f56d18563ef917cce3e843f3ede42193b08061c160c24a58"
     end
 
     on_intel do
-      url "https://github.com/Willxup/cpa-usage-keeper/releases/download/v2.2.1/cpa-usage-keeper_v2.2.1_darwin_amd64.tar.gz"
-      sha256 "f432a346b35cbfcf2cd5878af0ff354b6b754e26fe8db3b4be315720c69c6dac"
+      url "https://github.com/Willxup/cpa-usage-keeper/releases/download/v2.2.2/cpa-usage-keeper_v2.2.2_darwin_amd64.tar.gz"
+      sha256 "165d93d1f2417f34a387aeab79130638d8f3f92c6d5f96bb51ef2673f6276237"
     end
   end
 
